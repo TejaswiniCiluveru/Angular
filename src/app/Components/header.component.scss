@@ -1,0 +1,31 @@
+
+.header-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.header-window {
+  width: 80%;
+  max-width: 800px;
+  padding: 25px;
+  background-color: #eaf4ff;
+  border: 1px solid #b8d8f5;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+
+  h2 {
+    color: #1d4e89;
+    margin-bottom: 12px;
+    font-size: 26px;
+  }
+
+  p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+  }
+}

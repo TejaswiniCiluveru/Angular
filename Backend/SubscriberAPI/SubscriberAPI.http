@@ -1,0 +1,11 @@
+@SubscriberAPI_HostAddress = http://localhost:5289
+
+GET {{SubscriberAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{SubscriberAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

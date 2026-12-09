@@ -2,8 +2,8 @@ export interface Subscription {
   email: string;
   firstName: string;
   lastName: string;
-  age: Number;
-  captcha: string;
+  age: number;
+  comment: string;
 }
 
 export const initialData: Subscription = {
@@ -11,6 +11,6 @@ export const initialData: Subscription = {
   firstName: '',
   lastName: '',
   age: NaN,
-  captcha: '',
+  comment: '',
 
 }

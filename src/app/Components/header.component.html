@@ -1,86 +1,125 @@
-<div class="card">
-  <div class="card-header">
-    Subscribe to our Newsletter
-  </div>
-  <div class="card-body">
-    <form>
-      <!-- First Name -->
-      <div class="row">
-        <label class="row-label" for="firstNameId">
-          First Name
-        </label>
-        <div class="row-value">
-          <input type="text"
-                 class="form-control"
-                 id="firstNameId"
-                 placeholder="First Name (optional)" />
-        </div>
+
+<div class="header-container">
+
+  <div class="header-window">
+
+    <h2>Welcome to Our Newsletter!</h2>
+
+    <p>
+      Stay updated with the latest news, updates, and exciting offers.
+      Subscribe to our newsletter by filling out the form below.
+    </p>
+
+    <div class="card">
+
+      <div class="card-header">
+        Subscribe to our Newsletter
       </div>
 
-      <!-- Last Name -->
-      <div class="row">
-        <label class="row-label" for="lastNameId">
-          Last Name
-        </label>
-        <div class="row-value">
-          <input type="text"
-                 class="form-control"
-                 id="lastNameId"
-                 placeholder="Last Name (optional)" />
-        </div>
-      </div>
+      <div class="card-body">
 
-      <!-- Email -->
-      <div class="row">
-        <label class="row-label" for="emailId">
-          Email
-        </label>
-        <div class="row-value">
-          <input type="email"
-                 class="form-control"
-                 id="emailId"
-                 placeholder="Email address"
-                 required />
-        </div>
-      </div>
+        <form>
 
-      <!-- Age -->
-      <div class="row">
-        <label class="row-label" for="ageId">
-          Age
-        </label>
-        <div class="row-value">
-          <input type="number"
-                 class="form-control"
-                 id="ageId"
-                 min="1"
-                 max="120"
-                 placeholder="Age" />
-        </div>
-      </div>
+          <!-- First Name -->
+          <div class="row">
+            <label class="row-label" for="firstNameId">
+              First Name
+            </label>
 
-      <!-- Captcha -->
-      <div class="row">
-        <label class="row-label" for="captchaId">
-          Captcha
-        </label>
-        <div class="row-value">
-          <!-- Replace with your captcha widget (e.g., Google reCAPTCHA) or text input -->
-          <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div>
-          <input type="text"
-                 class="form-control"
-                 id="captchaId"
-                 placeholder="Enter captcha code"
-                 required />
-        </div>
-      </div>
+            <div class="row-value">
+              <input
+                type="text"
+                class="form-control"
+                id="firstNameId"
+                placeholder="First Name"
+                [formField]="subscribeForm.firstName"
+              />
+            </div>
+          </div>
 
-      <!-- Submit Button -->
-      <div class="row">
-        <div class="row-value">
-          <button type="submit" class="btn btn-primary">Subscribe</button>
-        </div>
+          <!-- Last Name -->
+          <div class="row">
+            <label class="row-label" for="lastNameId">
+              Last Name
+            </label>
+
+            <div class="row-value">
+              <input
+                type="text"
+                class="form-control"
+                id="lastNameId"
+                placeholder="Last Name"
+                [formField]="subscribeForm.lastName"
+              />
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="row">
+            <label class="row-label" for="emailId">
+              Email
+            </label>
+
+            <div class="row-value">
+              <input
+                type="email"
+                class="form-control"
+                id="emailId"
+                placeholder="Email address"
+                [formField]="subscribeForm.email"
+              />
+            </div>
+          </div>
+
+          <!-- Age -->
+          <div class="row">
+            <label class="row-label" for="ageId">
+              Age
+            </label>
+
+            <div class="row-value">
+              <input
+                type="number"
+                class="form-control"
+                id="ageId"
+                placeholder="Age"
+                [formField]="subscribeForm.age"
+              />
+            </div>
+          </div>
+
+          <!-- Comment -->
+          <div class="row">
+            <label class="row-label" for="commentId">
+              Comment
+            </label>
+
+            <div class="row-value">
+              <input
+                type="text"
+                class="form-control"
+                id="commentId"
+                placeholder="Enter comment"
+                [formField]="subscribeForm.comment"
+              />
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <div class="row">
+            <div class="row-value">
+              <button
+              type="button"
+              class="btn btn-primary"
+              (click)="onSubmit($event)">
+              Subscribe
+            </button>
+            </div>
+          </div>
+
+        </form>
+
       </div>
-    </form>
+    </div>
   </div>
 </div>
